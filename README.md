@@ -1,5 +1,7 @@
 <div align="center">
 
+<sub>**Français** · [English](README.en.md)</sub>
+
 <img src="MacDeck/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png" alt="MacDeck" width="128">
 
 # MacDeck iOS
